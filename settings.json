@@ -1,0 +1,11 @@
+{
+    "workbench.iconTheme": "vscode-icons",
+    "explorer.confirmDelete": false,
+    "files.autoSave": "afterDelay",
+    "explorer.compactFolders": false,
+    "workbench.colorTheme": "OM Theme (No Italic)",
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.enabled": false,
+    "explorer.confirmDragAndDrop": false,
+    "workbench.editor.empty.hint": "hidden"
+}
